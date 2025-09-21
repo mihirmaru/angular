@@ -1,0 +1,212 @@
+data = `
+
+    [
+  {
+    "id": 1,
+    "type": "accordion",
+    "title": "Create new Angular app",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Creates a new Angular workspace and application."
+      },
+      {
+        "type": "list-item",
+        "value": "By default in Angular 18 → standalone setup."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Options:",
+        "value": [
+          "<code class='singleLineCode'>--standalone</code> → explicitly enforces standalone (default in v18).",
+          "<code class='singleLineCode'>--routing</code> → adds routing setup.",
+          "<code class='singleLineCode'>--style=scss|css|sass|less</code> → choose stylesheet format.",
+          "<code class='singleLineCode'>--directory=.</code> → create app in current folder.",
+          "<code class='singleLineCode'>--skip-install</code> → don’t run npm install."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Create Angular App",
+    "snippetSubTitle": "Workspace & project setup",
+    "code_snippet": "ng new my-app"
+  },
+  {
+    "id": 2,
+    "type": "accordion",
+    "title": "Generate components & features",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Generates a new building block in the Angular project."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Commands:",
+        "value": [
+          "<code class='singleLineCode'>ng g component my-comp</code> → create component.",
+          "<code class='singleLineCode'>ng g service my-service</code> → create service.",
+          "<code class='singleLineCode'>ng g directive my-dir</code> → create directive.",
+          "<code class='singleLineCode'>ng g pipe my-pipe</code> → create pipe.",
+          "<code class='singleLineCode'>ng g guard my-guard</code> → create route guard.",
+          "<code class='singleLineCode'>ng g interceptor my-interceptor</code> → create HTTP interceptor."
+        ]
+      },
+      {
+        "type": "list-item",
+        "value": "Shorthand → <code class='singleLineCode'>ng g c</code>, <code class='singleLineCode'>ng g s</code>, etc."
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Generate Commands",
+    "snippetSubTitle": "Components, services, pipes, etc.",
+    "code_snippet": "ng generate component my-comp"
+  },
+  {
+    "id": 3,
+    "type": "accordion",
+    "title": "Build application",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Compiles the Angular app into static files for deployment."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Options:",
+        "value": [
+          "<code class='singleLineCode'>--configuration production</code> → production build.",
+          "<code class='singleLineCode'>--watch</code> → rebuilds on changes.",
+          "<code class='singleLineCode'>--output-path=dist/</code> → set build folder."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Build App",
+    "snippetSubTitle": "Prepare deployment files",
+    "code_snippet": "ng build --configuration production"
+  },
+  {
+    "id": 4,
+    "type": "accordion",
+    "title": "Serve application",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Runs local dev server with live reload."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Options:",
+        "value": [
+          "<code class='singleLineCode'>--port=4300</code> → run on custom port.",
+          "<code class='singleLineCode'>--open</code> → auto open browser.",
+          "<code class='singleLineCode'>--hmr</code> → enable Hot Module Replacement."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Serve App",
+    "snippetSubTitle": "Local dev server",
+    "code_snippet": "ng serve --open"
+  },
+  {
+    "id": 5,
+    "type": "accordion",
+    "title": "Test & Lint",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Testing and linting commands."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Commands:",
+        "value": [
+          "<code class='singleLineCode'>ng test</code> → run unit tests with Karma/Jasmine.",
+          "<code class='singleLineCode'>ng e2e</code> → run end-to-end tests.",
+          "<code class='singleLineCode'>ng lint</code> → check code formatting & linting rules."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Testing & Linting",
+    "snippetSubTitle": "Code quality & testing",
+    "code_snippet": "ng test"
+  },
+  {
+    "id": 6,
+    "type": "accordion",
+    "title": "Add Features (Schematics)",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Adds additional functionality to existing project."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Examples:",
+        "value": [
+          "<code class='singleLineCode'>ng add @angular/pwa</code> → turn app into PWA.",
+          "<code class='singleLineCode'>ng add @angular/material</code> → install Angular Material.",
+          "<code class='singleLineCode'>ng add tailwindcss</code> → add Tailwind support."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "ng add",
+    "snippetSubTitle": "Add schematics & libraries",
+    "code_snippet": "ng add @angular/material"
+  },
+  {
+    "id": 7,
+    "type": "accordion",
+    "title": "Update Angular",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Keeps Angular CLI & project packages up-to-date."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Examples:",
+        "value": [
+          "<code class='singleLineCode'>ng update</code> → checks update availability.",
+          "<code class='singleLineCode'>ng update @angular/core @angular/cli</code> → update core & CLI."
+        ]
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Update Project",
+    "snippetSubTitle": "Upgrade CLI & dependencies",
+    "code_snippet": "ng update @angular/core @angular/cli"
+  },
+  {
+    "id": 8,
+    "type": "accordion",
+    "title": "Legacy (Module-based) Setup",
+    "content": [
+      {
+        "type": "list-item",
+        "value": "Before Angular 18, apps were generated with NgModules instead of standalone."
+      },
+      {
+        "type": "sub-list-item",
+        "title": "Command:",
+        "value": [
+          "<code class='singleLineCode'>ng new my-app --no-standalone</code> → creates app with module setup."
+        ]
+      },
+      {
+        "type": "list-item",
+        "value": "Useful for migrating older Angular projects or when team prefers NgModules."
+      }
+    ],
+    "isContainCode": true,
+    "snippetTitle": "Legacy App Creation",
+    "snippetSubTitle": "NgModule based setup",
+    "code_snippet": "ng new my-app --no-standalone"
+  }
+]
+
+`;
